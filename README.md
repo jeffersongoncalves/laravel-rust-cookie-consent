@@ -2,6 +2,10 @@
 
 # Laravel Rust Cookie Consent
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-cookie-consent?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-cookie-consent/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cookie-consent/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-cookie-consent/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-cookie-consent?style=flat-square)](LICENSE.md)
+
 Cookie consent banner for [Laravel for Rust](https://laravel.com/rust), configured from the database: a simple allow/deny banner ([cookieconsent](https://github.com/osano/cookieconsent)) or per-category preferences ([vanilla-cookieconsent](https://github.com/orestbida/cookieconsent)), Google Consent Mode v2, script blocking per category, Global Privacy Control, privacy ledger recording and a cookie policy table.
 
 The settings are stored with [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), in the same rows as the PHP package (group `cookie_consent`).
